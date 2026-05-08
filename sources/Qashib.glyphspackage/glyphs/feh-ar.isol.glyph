@@ -2,7 +2,7 @@
 category = Letter;
 color = 9;
 glyphname = "feh-ar.isol";
-kernLeft = beh;
+kernLeft = beh.fina;
 kernRight = dal;
 layers = (
 {

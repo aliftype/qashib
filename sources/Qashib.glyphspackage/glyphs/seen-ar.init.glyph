@@ -1,7 +1,7 @@
 {
 category = Letter;
 glyphname = "seen-ar.init";
-kernLeft = seen;
+kernLeft = seen.medi;
 kernRight = beh.init;
 layers = (
 {

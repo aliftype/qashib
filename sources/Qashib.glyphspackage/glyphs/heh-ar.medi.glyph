@@ -2,7 +2,7 @@
 category = Letter;
 glyphname = "heh-ar.medi";
 kernLeft = heh;
-kernRight = beh;
+kernRight = beh.medi;
 layers = (
 {
 anchors = (

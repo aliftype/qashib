@@ -1,8 +1,7 @@
 {
 category = Letter;
 glyphname = "alef-ar.fina.short";
-kernLeft = alef.fina;
-kernRight = beh;
+kernRight = beh.medi;
 layers = (
 {
 anchors = (

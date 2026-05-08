@@ -2,6 +2,7 @@
 category = Letter;
 color = 7;
 glyphname = "qaf-ar.fina.hist";
+kernRight = beh.medi;
 layers = (
 {
 anchors = (

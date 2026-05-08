@@ -1,7 +1,7 @@
 {
 category = Letter;
 glyphname = "lam-ar.init.hah2";
-kernLeft = beh;
+kernLeft = beh.medi;
 kernRight = lam;
 layers = (
 {

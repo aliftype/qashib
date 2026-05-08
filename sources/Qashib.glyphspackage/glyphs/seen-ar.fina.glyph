@@ -2,7 +2,7 @@
 category = Letter;
 glyphname = "seen-ar.fina";
 kernLeft = noon.hist;
-kernRight = beh;
+kernRight = beh.medi;
 layers = (
 {
 anchors = (

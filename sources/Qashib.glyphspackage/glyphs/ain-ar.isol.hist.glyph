@@ -3,7 +3,7 @@ category = Letter;
 color = 7;
 glyphname = "ain-ar.isol.hist";
 kernLeft = hah.hist;
-kernRight = hah;
+kernRight = hah.init;
 layers = (
 {
 anchors = (

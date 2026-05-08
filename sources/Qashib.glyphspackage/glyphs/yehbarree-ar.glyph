@@ -2,7 +2,6 @@
 category = Letter;
 color = 9;
 glyphname = "yehbarree-ar";
-kernRight = hah;
 layers = (
 {
 anchors = (

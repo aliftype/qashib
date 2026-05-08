@@ -2,7 +2,7 @@
 category = Letter;
 color = 7;
 glyphname = "reh-ar.isol.hist";
-kernLeft = beh;
+kernLeft = beh.fina;
 layers = (
 {
 anchors = (

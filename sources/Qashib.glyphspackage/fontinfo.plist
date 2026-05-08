@@ -1075,17 +1075,24 @@ m01 = {
 };
 kerningRTL = {
 m01 = {
-"@MMK_R_beh" = {
-"@MMK_L_hah" = -30;
-"@MMK_L_yeh" = 40;
+"@MMK_R_beh.fina" = {
+"@MMK_L_hah.init" = -30;
 "alef-ar.isol" = -130;
-"hah-ar.fina" = -30;
 parenleft = -60;
+"yehbarree-ar" = -30;
 };
-"@MMK_R_hah" = {
+"@MMK_R_beh.medi" = {
+"@MMK_L_hah.medi" = -30;
+"@MMK_L_yeh.fina" = 40;
+"hah-ar.fina" = -30;
+};
+"@MMK_R_hah.hist" = {
+"alef-ar.isol" = -50;
+};
+"@MMK_R_hah.medi" = {
 "@MMK_L_ain" = -30;
-"@MMK_L_dal" = -10;
-"@MMK_L_hah" = -60;
+"@MMK_L_dal.fina" = -10;
+"@MMK_L_hah.medi" = -60;
 "ain-ar.medi.salt" = -10;
 "hah-ar.fina" = -75;
 "hah-ar.fina.salt1" = -35;
@@ -1096,13 +1103,7 @@ parenleft = -60;
 "reh-ar.fina" = -20;
 "yehbarree-ar.fina" = -60;
 };
-"@MMK_R_hah.hist" = {
-"alef-ar.isol" = -50;
-};
-"@MMK_R_hah.isol" = {
-"alef-ar.isol" = -20;
-};
-"@MMK_R_kaf" = {
+"@MMK_R_kaf.medi" = {
 "lam_alef-ar.fina" = -20;
 };
 "@MMK_R_lam-alef" = {
@@ -1113,14 +1114,7 @@ parenleft = -60;
 "alef-ar.isol" = -160;
 };
 "@MMK_R_noon" = {
-"alef-ar.isol" = -210;
 period = 70;
-};
-"@MMK_R_noon.hist" = {
-"alef-ar.isol" = -50;
-};
-"@MMK_R_qaf" = {
-"alef-ar.isol" = -80;
 };
 "@MMK_R_reh" = {
 "@MMK_L_dal" = -20;
@@ -1130,11 +1124,8 @@ period = 70;
 "@MMK_R_reh.hist" = {
 "alef-ar.isol" = -160;
 };
-"@MMK_R_sad" = {
-"@MMK_L_hah" = -10;
-};
-"@MMK_R_seen" = {
-"@MMK_L_hah" = -5;
+"@MMK_R_seen.medi" = {
+"@MMK_L_hah.medi" = -5;
 };
 "@MMK_R_waw" = {
 "alef-ar.isol" = -80;
@@ -1149,19 +1140,19 @@ period = 70;
 "@MMK_L_ain" = -20;
 };
 "ain-ar.medi" = {
-"@MMK_L_hah" = -60;
+"@MMK_L_hah.medi" = -60;
 };
 "ain-ar.medi.hist" = {
-"@MMK_L_hah" = -60;
+"@MMK_L_hah.medi" = -60;
 };
 "ain-ar.medi.hist.alt" = {
-"@MMK_L_dal" = -53;
+"@MMK_L_dal.fina" = -53;
 };
 "ain-ar.medi.salt" = {
-"@MMK_L_hah" = -45;
+"@MMK_L_hah.medi" = -45;
 };
 "beh-ar.medi" = {
-"@MMK_L_hah" = -5;
+"@MMK_L_hah.medi" = -5;
 "hah-ar.fina" = -5;
 };
 braceright = {
@@ -1171,12 +1162,12 @@ bracketright = {
 "alef-ar.isol" = -120;
 };
 "feh-ar.init" = {
-"@MMK_L_hah" = -60;
+"@MMK_L_hah.medi" = -60;
 "lam_alef-ar.fina" = -50;
 "meem-ar.medi" = -20;
 };
 "feh-ar.medi" = {
-"@MMK_L_hah" = -25;
+"@MMK_L_hah.medi" = -25;
 "lam_alef-ar.fina" = -30;
 "meem-ar.medi" = -12;
 };

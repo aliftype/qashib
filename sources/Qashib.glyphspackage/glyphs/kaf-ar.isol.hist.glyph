@@ -2,7 +2,7 @@
 category = Letter;
 color = 7;
 glyphname = "kaf-ar.isol.hist";
-kernLeft = beh;
+kernLeft = beh.fina;
 kernRight = dal;
 layers = (
 {

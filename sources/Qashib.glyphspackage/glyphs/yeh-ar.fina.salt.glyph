@@ -3,7 +3,7 @@ category = Letter;
 color = 6;
 glyphname = "yeh-ar.fina.salt";
 kernLeft = yeh;
-kernRight = yeh;
+kernRight = yeh.fina;
 layers = (
 {
 anchors = (

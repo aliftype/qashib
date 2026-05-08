@@ -1,8 +1,7 @@
 {
 category = Letter;
 glyphname = "hah-ar.isol";
-kernLeft = hah.isol;
-kernRight = hah;
+kernRight = hah.init;
 layers = (
 {
 anchors = (

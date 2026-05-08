@@ -2,7 +2,7 @@
 category = Letter;
 glyphname = "yeh-ar.fina";
 kernLeft = yeh;
-kernRight = yeh;
+kernRight = yeh.fina;
 layers = (
 {
 anchors = (

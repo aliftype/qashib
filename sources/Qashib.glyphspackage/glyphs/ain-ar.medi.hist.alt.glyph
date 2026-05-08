@@ -3,7 +3,7 @@ category = Letter;
 color = 7;
 glyphname = "ain-ar.medi.hist.alt";
 kernLeft = ain.hist.alt;
-kernRight = beh;
+kernRight = beh.medi;
 layers = (
 {
 anchors = (
@@ -31,7 +31,9 @@ closed = 1;
 nodes = (
 (283,0,l),
 (283,70,l),
-(243,70,l),
+(245,70,o),
+(243,93,o),
+(243,110,cs),
 (243,322,l),
 (214,278,o),
 (169,228,o),

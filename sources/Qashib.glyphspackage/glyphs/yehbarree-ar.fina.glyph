@@ -3,7 +3,7 @@ category = Letter;
 color = 9;
 glyphname = "yehbarree-ar.fina";
 kernLeft = yeh;
-kernRight = yeh;
+kernRight = yeh.fina;
 layers = (
 {
 anchors = (

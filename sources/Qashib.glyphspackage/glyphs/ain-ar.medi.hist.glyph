@@ -2,7 +2,7 @@
 category = Letter;
 color = 7;
 glyphname = "ain-ar.medi.hist";
-kernRight = beh;
+kernRight = beh.medi;
 layers = (
 {
 anchors = (

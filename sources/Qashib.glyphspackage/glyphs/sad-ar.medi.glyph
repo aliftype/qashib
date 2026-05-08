@@ -2,8 +2,8 @@
 category = Letter;
 color = 9;
 glyphname = "sad-ar.medi";
-kernLeft = beh;
-kernRight = dal;
+kernLeft = beh.medi;
+kernRight = dal.fina;
 layers = (
 {
 anchors = (

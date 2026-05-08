@@ -2,8 +2,8 @@
 category = Letter;
 color = 9;
 glyphname = "feh-ar.fina";
-kernLeft = beh;
-kernRight = beh;
+kernLeft = beh.fina;
+kernRight = beh.medi;
 layers = (
 {
 anchors = (

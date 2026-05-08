@@ -1,8 +1,8 @@
 {
 category = Letter;
 glyphname = "lam-ar.medi.hah2";
-kernLeft = beh;
-kernRight = beh;
+kernLeft = beh.medi;
+kernRight = beh.medi;
 layers = (
 {
 anchors = (

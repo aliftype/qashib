@@ -1,7 +1,7 @@
 {
 category = Letter;
 glyphname = "meem-ar.isol";
-kernLeft = beh;
+kernLeft = beh.fina;
 kernRight = meem;
 layers = (
 {

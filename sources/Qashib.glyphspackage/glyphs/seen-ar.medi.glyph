@@ -1,8 +1,8 @@
 {
 category = Letter;
 glyphname = "seen-ar.medi";
-kernLeft = seen;
-kernRight = beh;
+kernLeft = seen.medi;
+kernRight = beh.medi;
 layers = (
 {
 anchors = (

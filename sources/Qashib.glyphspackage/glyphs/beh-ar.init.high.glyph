@@ -1,7 +1,7 @@
 {
 category = Letter;
 glyphname = "beh-ar.init.high";
-kernLeft = beh;
+kernLeft = beh.medi;
 kernRight = beh.init;
 layers = (
 {

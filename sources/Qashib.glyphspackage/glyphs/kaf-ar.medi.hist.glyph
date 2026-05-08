@@ -2,8 +2,8 @@
 category = Letter;
 color = 7;
 glyphname = "kaf-ar.medi.hist";
-kernLeft = kaf;
-kernRight = dal;
+kernLeft = kaf.medi;
+kernRight = dal.fina;
 layers = (
 {
 anchors = (

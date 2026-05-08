@@ -571,7 +571,7 @@
     {
       "only": "Qashib.ttf",
       "input": "بي",
-      "expectation": "twodotsbelow-ar=1@301,-121+0|yehbarree-ar.fina.baseline=1+235|dotbelow-ar=0@42,-35+0|beh-ar.init=0@40,82+590",
+      "expectation": "twodotsbelow-ar=1@301,-121+0|yehbarree-ar.fina.baseline=1+235|dotbelow-ar=0@2,-35+0|beh-ar.init=0@0,82+550",
       "features": {
         "salt": 2
       }
@@ -651,7 +651,7 @@
     {
       "only": "Qashib.ttf",
       "input": "لي",
-      "expectation": "twodotsbelow-ar=1@301,-121+0|yehbarree-ar.fina.baseline=1+235|lam-ar.init.hah1=0@40,-8+590",
+      "expectation": "twodotsbelow-ar=1@301,-121+0|yehbarree-ar.fina.baseline=1+235|lam-ar.init.hah1=0@0,-8+550",
       "features": {
         "salt": 2
       }
@@ -1625,7 +1625,7 @@
     {
       "only": "Qashib.ttf",
       "input": "صے",
-      "expectation": "yehbarree-ar.fina.baseline=1+235|sad-ar.init=0@40,82+830"
+      "expectation": "yehbarree-ar.fina.baseline=1+235|sad-ar.init=0@0,82+790"
     },
     {
       "only": "Qashib.ttf",
@@ -1645,7 +1645,7 @@
     {
       "only": "Qashib.ttf",
       "input": "طے",
-      "expectation": "yehbarree-ar.fina.baseline=1+235|tah-ar.init.hah1=0@40,-8+830"
+      "expectation": "yehbarree-ar.fina.baseline=1+235|tah-ar.init.hah1=0@0,-8+790"
     },
     {
       "only": "Qashib.ttf",
@@ -1945,7 +1945,7 @@
     {
       "only": "Qashib.ttf",
       "input": "لے",
-      "expectation": "yehbarree-ar.fina.baseline=1+235|lam-ar.init.hah1=0@40,-8+590"
+      "expectation": "yehbarree-ar.fina.baseline=1+235|lam-ar.init.hah1=0@0,-8+550"
     },
     {
       "only": "Qashib.ttf",
@@ -2025,7 +2025,7 @@
     {
       "only": "Qashib.ttf",
       "input": "ىے",
-      "expectation": "yehbarree-ar.fina.baseline=1+235|beh-ar.init=0@40,82+590"
+      "expectation": "yehbarree-ar.fina.baseline=1+235|beh-ar.init=0@0,82+550"
     },
     {
       "only": "Qashib.ttf",
@@ -2075,7 +2075,7 @@
     {
       "only": "Qashib.ttf",
       "input": "لم تحاجون",
-      "expectation": "dotcenter-ar=8@117,-125+0|noon-ar.isol=8+371|waw-ar.fina=7+420|dotbelow-ar=6@43,-117+0|hah-ar.init=6@-10,0+494|alef-ar.fina=5@-30,0+70|hah-ar.medi=4+141|twodotsabove-ar=3@-70,431+0|beh-ar.init=3@-30,90+330|space=2+200|meem-ar.fina=1+620|lam-ar.init=0+100"
+      "expectation": "dotcenter-ar=8@117,-125+0|noon-ar.isol=8+371|waw-ar.fina=7+420|dotbelow-ar=6@43,-117+0|hah-ar.init=6@-10,0+494|alef-ar.fina=5+100|hah-ar.medi=4+141|twodotsabove-ar=3@-70,431+0|beh-ar.init=3@-30,90+330|space=2+200|meem-ar.fina=1+620|lam-ar.init=0+100"
     },
     {
       "only": "Qashib.ttf",
@@ -2100,7 +2100,7 @@
     {
       "only": "Qashib.ttf",
       "input": "الے",
-      "expectation": "yehbarree-ar.fina.baseline=2+235|lam-ar.init.short=1@40,82+590|alef-ar.isol=0+591"
+      "expectation": "yehbarree-ar.fina.baseline=2+235|lam-ar.init.short=1@0,82+550|alef-ar.isol=0+591"
     },
     {
       "only": "Qashib.ttf",
@@ -3425,7 +3425,7 @@
     {
       "only": "Qashib.ttf",
       "input": "وصے",
-      "expectation": "yehbarree-ar.fina.baseline=2+235|sad-ar.init=1@40,82+830|waw-ar.isol=0+430"
+      "expectation": "yehbarree-ar.fina.baseline=2+235|sad-ar.init=1@0,82+790|waw-ar.isol=0+430"
     },
     {
       "only": "Qashib.ttf",
@@ -3520,7 +3520,7 @@
     {
       "only": "Qashib.ttf",
       "input": "اوتے",
-      "expectation": "yehbarree-ar.fina.baseline=3+235|twodotsabove-ar=2@0,423+0|beh-ar.init=2@40,82+590|waw-ar.isol=1+430|alef-ar.isol=0+591"
+      "expectation": "yehbarree-ar.fina.baseline=3+235|twodotsabove-ar=2@-40,423+0|beh-ar.init=2@0,82+550|waw-ar.isol=1+430|alef-ar.isol=0+591"
     },
     {
       "only": "Qashib.ttf",
@@ -4475,7 +4475,7 @@
     {
       "only": "Qashib.ttf",
       "input": "حاججتم",
-      "expectation": "meem-ar.fina=5+620|twodotsabove-ar=4@-40,341+0|beh-ar.medi=4+100|dotbelow-ar=3@53,-117+0|hah-ar.medi=3+141|dotbelow-ar=2@323,-27+0|hah-ar.init=2@-60,90+444|alef-ar.fina=1@-30,0+70|hah-ar.init=0+504"
+      "expectation": "meem-ar.fina=5+620|twodotsabove-ar=4@-40,341+0|beh-ar.medi=4+100|dotbelow-ar=3@53,-117+0|hah-ar.medi=3+141|dotbelow-ar=2@323,-27+0|hah-ar.init=2@-60,90+444|alef-ar.fina=1+100|hah-ar.init=0+504"
     },
     {
       "only": "Qashib.ttf",
@@ -4666,6 +4666,11 @@
       "only": "Qashib.ttf",
       "input": "يلج",
       "expectation": "dotcenter-ar=2@139,-114+0|hah-ar.fina=2+164|lam-ar.medi.hah1=1@-30,0+70|twodotsbelow-ar=0@68,-117+0|beh-ar.init=0@0,90+250"
+    },
+    {
+      "only": "Qashib.ttf",
+      "input": "دح",
+      "expectation": "hah-ar.isol=1+515|dal-ar.isol=0@-30,0+910"
     }
   ],
   "configuration": {

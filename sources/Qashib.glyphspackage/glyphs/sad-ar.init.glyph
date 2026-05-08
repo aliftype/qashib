@@ -2,7 +2,7 @@
 category = Letter;
 color = 9;
 glyphname = "sad-ar.init";
-kernLeft = beh;
+kernLeft = beh.medi;
 kernRight = dal;
 layers = (
 {

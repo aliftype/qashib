@@ -2,7 +2,7 @@
 category = Letter;
 color = 9;
 glyphname = "kaf-ar.init";
-kernLeft = kaf;
+kernLeft = kaf.medi;
 kernRight = dal;
 layers = (
 {
