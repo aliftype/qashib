@@ -1,5 +1,5 @@
 {
-.appVersion = "3436";
+.appVersion = "3529";
 .formatVersion = 3;
 axes = (
 {
@@ -1036,6 +1036,10 @@ visible = 1;
 }
 );
 instances = (
+{
+name = Regular;
+type = variable;
+},
 {
 axesValues = (
 10,
