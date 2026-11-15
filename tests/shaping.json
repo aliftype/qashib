@@ -1,4 +1,9 @@
 {
+  "harfbuzz": "15.0.0",
+  "uharfbuzz": "0.57.0",
+  "fonts": {
+    "Qashib.ttf": "9f0ce75a241b3a2e89dcbea0b1ade8219f47df0b"
+  },
   "tests": [
     {
       "only": "Qashib.ttf",
